@@ -53,7 +53,7 @@ export default function Home() {
           </div>
 
           <p className="text-base font-light opacity-60">
-            Novi's prescription program is scientifically proven to help you reach your goal weight 58.5% faster.
+            Novi&apos;s prescription program is scientifically proven to help you reach your goal weight 58.5% faster.
           </p>
         </div>
 

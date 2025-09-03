@@ -2,11 +2,7 @@
 
 import React, { useRef, useEffect } from "react";
 
-interface Props {
-  className?: string;
-}
-
-export default function Funnel({ className = "" }: Props) {
+export default function Funnel() {
   const svgRef = useRef<SVGSVGElement>(null);
   const pathRef = useRef<SVGPathElement>(null);
 

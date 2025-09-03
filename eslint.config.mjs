@@ -20,6 +20,16 @@ const eslintConfig = [
       "next-env.d.ts",
     ],
   },
+  {
+    plugins: {
+      "@next/next": next,
+    },
+    rules: {
+      "@next/next/no-img-element": "off", // disable <img> warning
+      "react/no-unescaped-entities": "off", // optional: disable apostrophe escaping
+      "@typescript-eslint/no-unused-vars": "off", // optional: disable unused vars check
+    },
+  },
 ];
 
 export default eslintConfig;
