@@ -57,7 +57,7 @@ export default function Home() {
           </p>
         </div>
 
-        <button className="w-full text-black-800 bg-white text-novi-purple font-semibold py-3 px-12 rounded-full shadow-lg transition-transform transform hover:scale-105 active:scale-95 flex justify-center items-center gap-2">
+        <button className="w-full text-black-800 bg-white text-novi-purple font-semibold py-3 px-12 rounded-full shadow-lg transition-transform transform cursor-pointer flex justify-center items-center gap-2">
           Next
           <Image
             src={"/right-arrow.svg"}
