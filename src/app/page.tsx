@@ -35,7 +35,7 @@ export default function Home() {
         </div>
 
         <div className="flex flex-col gap-6 items-center justify-center">
-          <p className="text-6xl md:text-7xl font-light ">
+          <p className="text-6xl md:text-7xl font-light lining-nums font-[syne] ">
             170 <span className={`text-5xl opacity-70 align-top ${playfairDisplay.className}`}>lbs</span>
           </p>
           <p className="text-2xl md:text-3xl font-medium">is achievable with Novi</p>
