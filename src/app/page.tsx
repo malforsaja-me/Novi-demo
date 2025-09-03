@@ -1,9 +1,9 @@
 'use client';
-import React, { useEffect, useRef } from 'react';
+import React from 'react';
 import './globals.css';
 import Image from 'next/image';
 import Funnel from "./components/Funnel";
-import { playfairDisplay, syne } from './utils/fonts';
+import { playfairDisplay } from './utils/fonts';
 
 export default function Home() {
   return (
